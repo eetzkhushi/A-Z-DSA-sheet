@@ -7,7 +7,7 @@ public:
         }
 
         vector<pair<int, int>> frqVec;
-        for(auto it : omp){
+        for(auto& it : omp){
             frqVec.push_back({it.second, it.first});
         }
 
