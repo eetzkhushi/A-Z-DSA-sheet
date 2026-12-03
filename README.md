@@ -35,17 +35,20 @@ Author - Khushi
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0001-two-sum) |
+| [0217-contains-duplicate](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0347-top-k-frequent-elements) |
 ## Sorting
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0347-top-k-frequent-elements) |
 ## Array
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0001-two-sum) |
+| [0217-contains-duplicate](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0347-top-k-frequent-elements) |
 ## Divide and Conquer
 |  |
