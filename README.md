@@ -9,6 +9,7 @@ Author - Khushi
 | ------- |
 | [0007-reverse-integer](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0013-roman-to-integer) |
 | [0509-fibonacci-number](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0509-fibonacci-number) |
 ## Dynamic Programming
 |  |
@@ -29,12 +30,14 @@ Author - Khushi
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0013-roman-to-integer) |
 | [0125-valid-palindrome](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0242-valid-anagram) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0013-roman-to-integer) |
 | [0217-contains-duplicate](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0347-top-k-frequent-elements) |
