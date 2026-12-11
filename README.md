@@ -38,12 +38,14 @@ Author - Khushi
 | ------- |
 | [0001-two-sum](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0013-roman-to-integer) |
+| [0169-majority-element](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0347-top-k-frequent-elements) |
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0347-top-k-frequent-elements) |
@@ -51,11 +53,13 @@ Author - Khushi
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0347-top-k-frequent-elements) |
 ## Divide and Conquer
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0347-top-k-frequent-elements) |
 ## Heap (Priority Queue)
 |  |
@@ -68,9 +72,14 @@ Author - Khushi
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0347-top-k-frequent-elements) |
 ## Quickselect
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0347-top-k-frequent-elements) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
