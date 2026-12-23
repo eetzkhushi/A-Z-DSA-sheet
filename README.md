@@ -26,6 +26,7 @@ Author - Khushi
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0125-valid-palindrome](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0125-valid-palindrome) |
 ## String
 |  |
@@ -53,6 +54,7 @@ Author - Khushi
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0001-two-sum) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0169-majority-element](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0347-top-k-frequent-elements) |
