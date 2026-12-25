@@ -2,8 +2,8 @@ class Solution {
 public:
     int removeDuplicates(vector<int>& nums) {
         int left = 0;
-        for(int right = 1; right < nums.size(); right++){
-            if (nums[right] != nums[left]){
+        for (int right = 1; right < nums.size(); right++){
+            if(nums[right] != nums[left]){
                 left++;
                 nums[left] = nums[right];
             }
@@ -11,4 +11,3 @@ public:
         return left + 1;
     }
 };
-// Complexity: O(n) time, O(1) space.
