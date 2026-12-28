@@ -32,6 +32,7 @@ Author - Khushi
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0013-roman-to-integer) |
+| [0020-valid-parentheses](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0242-valid-anagram) |
 ## Hash Table
@@ -84,4 +85,12 @@ Author - Khushi
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0169-majority-element) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
