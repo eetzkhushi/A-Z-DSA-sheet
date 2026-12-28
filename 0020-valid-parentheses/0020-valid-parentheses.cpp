@@ -1,8 +1,8 @@
 class Solution {
 public:
     bool isValid(string s) {
-        std::stack<char> st;
-        std::unordered_map<char, char> matching = {
+        stack<char> st;
+        unordered_map<char, char> matching = {
             {')', '('},
             {'}', '{'},
             {']', '['}
