@@ -33,6 +33,7 @@ Author - Khushi
 | ------- |
 | [0013-roman-to-integer](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0020-valid-parentheses) |
+| [0049-group-anagrams](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0242-valid-anagram) |
 ## Hash Table
@@ -40,6 +41,7 @@ Author - Khushi
 | ------- |
 | [0001-two-sum](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0013-roman-to-integer) |
+| [0049-group-anagrams](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0242-valid-anagram) |
@@ -47,6 +49,7 @@ Author - Khushi
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0242-valid-anagram) |
@@ -56,6 +59,7 @@ Author - Khushi
 | ------- |
 | [0001-two-sum](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0049-group-anagrams](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/eetzkhushi/A-Z-DSA-sheet/tree/master/0347-top-k-frequent-elements) |
